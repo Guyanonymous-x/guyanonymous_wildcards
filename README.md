@@ -1143,4 +1143,8 @@ From [README_v3_changes.txt](docs/README_v3_changes.txt):
 
 ## Credits
 
-Guyanonymous' Wildcards by Guyanonymous. The repository includes no license file.
+Guyanonymous' Wildcards by Guyanonymous.
+
+## License
+
+Free for non-commercial use, under the [PolyForm Noncommercial License 1.0.0](LICENSE.md). The prompts and images you make using these lists are yours, including for commercial use. For any other commercial use of the lists, open an issue titled "Commercial license request" to ask for permission.
